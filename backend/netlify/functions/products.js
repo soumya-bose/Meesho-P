@@ -37,5 +37,5 @@ exports.handler = async (event, context) => {
       statusCode: 500,
       body: JSON.stringify({ error: 'Internal server error' })
     };
-  }
+  };
 };
